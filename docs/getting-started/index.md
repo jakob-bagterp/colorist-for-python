@@ -5,6 +5,7 @@ tags:
     - Tutorial
     - Installation
     - PyPI
+    - uv
 ---
 
 # Get Started with Colorist in 2 Easy Steps 🚀
@@ -13,11 +14,28 @@ Ready to try the easy way to add color to your Python code? Let's get started:
 ## 1. Install Colorist for Python Package
 Assuming that [Python](https://www.python.org/) is already installed, execute this command in the terminal to install the Colorist package:
 
-```shell title=""
-pip install colorist
-```
+=== "pip"
 
-Find more details and options in the [installation guide](installation.md).
+    ```shell title=""
+    pip install colorist
+    ```
+
+=== "uv"
+
+    ```shell title=""
+    uv add colorist
+    ```
+
+=== "brew"
+
+    Homebrew is available for macOS and Linux.
+
+    ```shell title=""
+    brew tap jakob-bagterp/colorist
+    brew install colorist
+    ```
+
+Find more details in the [installation guide](installation.md).
 
 ## 2. First Script
 You're now ready to go:
