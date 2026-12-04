@@ -28,15 +28,6 @@ Assuming that [Python](https://www.python.org/) is already installed, execute th
     uv add colorist
     ```
 
-=== "brew"
-
-    Homebrew is available for macOS and Linux.
-
-    ```shell title=""
-    brew tap jakob-bagterp/colorist
-    brew install colorist
-    ```
-
 Find more details in the [installation guide](installation.md).
 
 ## 2. First Script
