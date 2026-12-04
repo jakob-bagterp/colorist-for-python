@@ -22,7 +22,7 @@ Assuming that [Python](https://www.python.org/) is already installed, execute th
 
 === "uv"
 
-    Requires a uv project. If you don't have one yet, create it with `uv init` first.
+    Requires a uv project. If you don't have one yet, create it with `uv init` first. Then run your scripts in the project environment with `uv run python script.py`.
 
     ```shell title=""
     uv add colorist
