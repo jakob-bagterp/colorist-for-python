@@ -216,7 +216,7 @@ wheels = [
 
 [[package]]
 name = "colorist"
-version = "1.8.16"
+version = "1.9.0"
 source = { editable = "." }
 
 [package.dev-dependencies]
