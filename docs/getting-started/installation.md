@@ -10,7 +10,7 @@ tags:
 
 # How to Install Colorist for Python
 ## Prerequisites
-* [Python 3.10 or higher](https://www.python.org)
+* [Python 3.11 or higher](https://www.python.org)
 * Linux, macOS, or Windows operating system
 
 Assuming that Python is installed already, you can install Colorist with any of the following package managers: pip, uv, or Homebrew.

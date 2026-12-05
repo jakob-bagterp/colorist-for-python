@@ -28,7 +28,7 @@ jobs:
         with:
           python-version: "3.15"
 
-      # Let uv use Python 3.15 from setup-python instead of 3.10 from the .python-version file:
+      # Let uv use Python 3.15 from setup-python instead of 3.11 from the .python-version file:
       - name: Use Python from setup-python in uv
         run: echo "UV_PYTHON=${{ steps.setup-python.outputs.python-path }}" >> "$GITHUB_ENV"
 
