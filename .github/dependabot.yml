@@ -9,7 +9,13 @@ updates:
     schedule:
       interval: monthly
 
-  - package-ecosystem: pip
+  # Use uv instead of pip, so the lock file is updated together with pyproject.toml:
+  - package-ecosystem: uv
     directory: /
     schedule:
       interval: monthly
+    groups:
+      # Update these together, as new versions of mkdocstrings-python may require a newer mkdocstrings:
+      mkdocstrings:
+        patterns:
+          - "mkdocstrings*"
