@@ -53,7 +53,7 @@ docs = [
     "mkdocs-minify-plugin==0.8.0",
     "mkdocs-redirects==1.2.3",
     "mkdocstrings==1.0.6",
-    "mkdocstrings-python==2.0.9",
+    "mkdocstrings-python==2.0.12",
 ]
 
 [build-system]
