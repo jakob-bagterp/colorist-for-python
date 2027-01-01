@@ -41,7 +41,7 @@ dev = [
     "pytest-cov==7.1.0",
     "pytest-xdist==3.8.0",
     "ruff==0.17.8",
-    "tox==4.65.0",
+    "tox==4.71.1",
     "tox-gh-actions==3.5.1",
     "tox-uv==1.40.1",
 ]
