@@ -260,7 +260,7 @@ dev = [
 ]
 docs = [
     { name = "mkdocs", specifier = "==1.6.1" },
-    { name = "mkdocs-git-revision-date-localized-plugin", specifier = "==1.7.2" },
+    { name = "mkdocs-git-revision-date-localized-plugin", specifier = "==1.8.1" },
     { name = "mkdocs-material", specifier = "==9.8.3" },
     { name = "mkdocs-material-extensions", specifier = "==1.3.1" },
     { name = "mkdocs-minify-plugin", specifier = "==0.8.0" },
@@ -838,7 +838,7 @@ wheels = [
 
 [[package]]
 name = "mkdocs-git-revision-date-localized-plugin"
-version = "1.7.2"
+version = "1.8.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "babel" },
@@ -847,9 +847,9 @@ dependencies = [
     { name = "packaging" },
     { name = "tzdata", marker = "sys_platform == 'win32'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/cc/25/bcca8e00580fe2d9fce451a66c61052d2111be15c8ec4e348449ceb0ec94/mkdocs_git_revision_date_localized_plugin-1.7.2.tar.gz", hash = "sha256:3e5963dce2e52c7ba3cb5de6e7a10d1f7836f275599df05b5ec2d587bed4e270", size = 84993, upload-time = "2026-11-26T13:25:46.473Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/d1/d0/c8d2d12ba1a61e8ace62b38680df62639cf266a90459216cab9001e0e4bc/mkdocs_git_revision_date_localized_plugin-1.8.1.tar.gz", hash = "sha256:b0289028e2c1394fd21dae96a14649d95a8a075a7c245fcce9b97a4682983fb4", size = 94264, upload-time = "2026-12-27T20:24:14.747Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/cf/51/17aef8cbe1a8f0a0470ca8d83d7def7f2381b89615bbddef1879f6f1f914/mkdocs_git_revision_date_localized_plugin-1.7.2-py3-none-any.whl", hash = "sha256:b875c5c3206261adb88ac97974212d87f16c1f47e90deb865c840cb58a3116d5", size = 31914, upload-time = "2026-11-26T13:25:45.098Z" },
+    { url = "https://files.pythonhosted.org/packages/f9/30/121cad6ab362ac3bb0c3903144f79b252dfa56486bb9a38246a0341b25e7/mkdocs_git_revision_date_localized_plugin-1.8.1-py3-none-any.whl", hash = "sha256:744512e2edeef32f6fa46add4eb597cb2b53635ffc5267a5d2e26fb9fcd4ad04", size = 33071, upload-time = "2026-12-27T20:24:13.687Z" },
 ]
 
 [[package]]
