@@ -1,4 +1,4 @@
-name: MkDocs
+name: Deploy Documentation
 
 on:
   push:
@@ -6,13 +6,26 @@ on:
       - master
 
 permissions:
-  contents: write
+  contents: read
+  pages: write
+  id-token: write
+
+# Finish a deployment in progress before starting the next, so an older build can't replace a newer one:
+concurrency:
+  group: pages
+  cancel-in-progress: false
 
 jobs:
   deploy-docs:
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
 
     steps:
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v6
+
       - name: Checkout repository
         uses: actions/checkout@v7
         with:
@@ -29,20 +42,23 @@ jobs:
       - name: Use Python from setup-python in uv
         run: echo "UV_PYTHON=${{ steps.setup-python.outputs.python-path }}" >> "$GITHUB_ENV"
 
-      - name: Set up cached packages
-        run: echo "cache_id=$(date --utc '+%V')" >> $GITHUB_ENV
-      - uses: actions/cache@v6
-        with:
-          key: mkdocs-material-${{ env.cache_id }}
-          path: .cache
-          restore-keys: |
-            mkdocs-material-
-
       - name: Install uv
         uses: astral-sh/setup-uv@v7
 
       - name: Install dependencies
         run: uv sync --frozen --group docs
 
-      - name: Build and deploy MkDocs website to GitHub Pages
-        run: uv run mkdocs gh-deploy --force
+      - name: Add last modified dates to pages for sitemap
+        run: .github/scripts/add_last_modified_dates.sh
+
+      - name: Build documentation website with Zensical
+        run: uv run zensical build --clean --strict
+
+      - name: Upload documentation website as artifact
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+      - name: Deploy documentation website to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5

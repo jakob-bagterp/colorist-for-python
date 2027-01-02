@@ -125,8 +125,8 @@ markdown_extensions:
   - footnotes
   - tables
   - pymdownx.emoji:
-      emoji_index: !!python/name:material.extensions.emoji.twemoji
-      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+      emoji_index: !!python/name:zensical.extensions.emoji.twemoji
+      emoji_generator: !!python/name:zensical.extensions.emoji.to_svg
 
 extra:
   social:
@@ -174,6 +174,7 @@ extra_css:
   - assets/stylesheets/tables.css
 
 extra_javascript:
+  - assets/javascripts/search-analytics.js
   - assets/scripts/text-contrast.js
 
 plugins:
@@ -207,11 +208,8 @@ plugins:
       htmlmin_opts:
           remove_comments: true
       js_files:
-          - js/timeago_mkdocs_material.js
           - assets/scripts/text-contrast.js
       css_files:
-          - css/timeago.css
-          - assets/_mkdocstrings.css
           - assets/stylesheets/colors.css
   - redirects:
       redirect_maps:
@@ -225,6 +223,7 @@ plugins:
 exclude_docs: |
   /requirements.txt
   /README.md
+  /assets/overrides/
 
 watch:
   - src
