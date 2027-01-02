@@ -32,7 +32,7 @@ git ls-files 'docs/*.md' ':!docs/README.md' | while read -r page; do
       # Objects can be imported by the package, e.g. "::: colorist.ColorRGB" is rendered from src/colorist/model/foreground/rgb.py:
       package="src/${module//.//}/__init__.py"
       if [[ -f "$package" ]]; then
-        import=$(OBJECT="$object" perl -ne 'print "$1\n" if /^from \.(\w\S*) import .*\b$ENV{OBJECT}\b/' "$package")
+        import=$(OBJECT="$object" perl -0777 -ne 'print "$1\n" if /^from \.(?!$ENV{OBJECT} )(\w\S*) import (?:\([^)]*?|[^\n(]*?)\b$ENV{OBJECT}\b/m' "$package")
         module="$module${import:+.$import}"
       fi
     done
