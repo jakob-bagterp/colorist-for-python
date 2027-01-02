@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  {%- for page in pages -%}
+    {%- if page.canonical_url %}
+      <url>
+        <loc>{{ page.canonical_url }}</loc>
+        {#- The workflows add the date of the last merge to the front matter. Local builds use the date of the last commit: #}
+        {%- set last_modified = page.meta.lastmod or page.meta.git_revision_date_localized_raw_iso_date %}
+        {%- if last_modified %}
+        <lastmod>{{ last_modified }}</lastmod>
+        {%- endif %}
+      </url>
+    {%- endif -%}
+  {%- endfor %}
+</urlset>

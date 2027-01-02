@@ -83,8 +83,8 @@ You can use the same method to apply other colors and effects to text or backgro
 * [Effects](effects.md)
 
 <div class="color-cubes">
-    <img src="../../assets/images/cubes/cube_bright.svg" alt="Color cube bright">
-    <img src="../../assets/images/cubes/cube_dark.svg" alt="Color cube dark">
+    <img src="../assets/images/cubes/cube_bright.svg" alt="Color cube bright">
+    <img src="../assets/images/cubes/cube_dark.svg" alt="Color cube dark">
 </div>
 
 ## Support the Project
